@@ -1,4 +1,4 @@
--- dm (or ping) .weound (nick) if theres missing words
+-- dm (or ping) skiddingonthescene (nick) if theres missing words
 return {
     xisterzeriussb = {
         ["rbxassetid://97572492784626"] = "Alice",
@@ -1204,6 +1204,25 @@ return {
         ["rbxassetid://95605974358599"] = "wow",
         ["rbxassetid://138038918603851"] = "owl",
         ["rbxassetid://93995399087790"] = "try",
+		["rbxassetid://80818609029055"] = "leg",
+		["rbxassetid://100666064228412"] = "frog",
+		["rbxassetid://115751029430476"] = "key",
+		["rbxassetid://113394271844752"] = "bear",
+		["rbxassetid://136041392986518"] = "box",
+		["rbxassetid://96918517607393"] = "hen",
+		["rbxassetid://13578797144197"] = "boat",
+		["rbxassetid://105638871820659"] = "drum",
+		["rbxassetid://111334016738823"] = "fox",
+		["rbxassetid://73773595565046"] = "nose",
+		["rbxassetid://104924374063187"] = "nut",
+		["rbxassetid://98842736983546"] = "pen",
+		["rbxassetid://97162931950663"] = "sad",
+		["rbxassetid://82707304601629"] = "map",
+		["rbxassetid://80188201571475"] = "pig",
+		["rbxassetid://73416740013120"] = "wring",
+		["rbxassetid://1316962004608"] = "toy",
+		["rbxassetid://139133858738094"] = "lamp",
+		["rbxassetid://75380749846967"] = "hot",
 
         -- novice
         ["rbxassetid://138438978998832"] = "dive",
