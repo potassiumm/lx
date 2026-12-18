@@ -17,6 +17,8 @@ local games = {
     [16812202] = 'spelling-bee.luau', -- fsb
     [358916245] = 'spelling-bee.luau', -- csb
     [2682905822] = 'spelling-bee.luau', -- xzsb
+    [334352478] = 'spelling-bee.luau', -- gsb
+    [709739] = 'spelling-bee.luau', -- ttg
     [783008896] = 'jump-to-steal.luau',
     [256494703] = 'jump-for-animals.luau',
 }
